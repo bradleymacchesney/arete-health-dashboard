@@ -15,7 +15,7 @@ ARETE brings wearable-style metrics and daily check-ins into a single dashboard.
 
 This repository is a standalone, AI-assisted portfolio adaptation of the private ARETE application. It uses entirely fictional records and does not contain personal health data, account credentials, production URLs, or live Fitbit connections.
 
-![ARETE dashboard displaying fictional sample readings](docs/dashboard.jpg)
+![ARETE dashboard displaying fictional sample readings](docs/overview-preview.jpg)
 
 ## Features
 
@@ -27,7 +27,7 @@ This repository is a standalone, AI-assisted portfolio adaptation of the private
 - **Simulated wearable import:** load 7, 30, or 90 days of fictional Fitbit-style data without an account.
 - **CSV export**, historical date navigation, and customizable panel order.
 
-![ARETE correlation explorer using fictional readings](docs/correlations.jpg)
+![ARETE correlation explorer using fictional readings](docs/correlation-preview.jpg)
 
 ## Run locally
 
